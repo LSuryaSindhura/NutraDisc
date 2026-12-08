@@ -107,14 +107,12 @@ def analyze():
 
         return jsonify(result)
 
-    except Exception:
-
-        app.logger.exception("Analysis failed")
-
-        return jsonify({
-            "status": "error",
-            "message": "Analysis failed. Check terminal."
-        }), 500
+    except Exception as e:
+    app.logger.exception("Analysis failed")
+    return jsonify({
+        "status": "error",
+        "message": "Analysis failed. Check server logs."
+    }), 500
 
 @app.route("/network", methods=["GET"])
 def network():
