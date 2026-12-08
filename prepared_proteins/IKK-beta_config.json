@@ -1,0 +1,14 @@
+{
+    "protein": "IKK-beta",
+    "pdb_id": "4KIK",
+    "chains": [
+        "A"
+    ],
+    "reference_ligand": "KSA",
+    "center_x": 48.439,
+    "size_x": 22,
+    "center_y": 29.976,
+    "size_y": 22,
+    "center_z": -56.95,
+    "size_z": 22
+}

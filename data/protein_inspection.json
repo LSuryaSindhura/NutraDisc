@@ -1,0 +1,857 @@
+[
+    {
+        "protein": "ACAN",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 306
+            },
+            {
+                "chain": "B",
+                "residues": 301
+            }
+        ],
+        "ligands": [
+            {
+                "name": "NAG",
+                "chain": "A",
+                "residue": "401",
+                "atom_count": 14
+            },
+            {
+                "name": "NAG",
+                "chain": "A",
+                "residue": "402",
+                "atom_count": 14
+            },
+            {
+                "name": "NAG",
+                "chain": "A",
+                "residue": "403",
+                "atom_count": 14
+            },
+            {
+                "name": "NAG",
+                "chain": "B",
+                "residue": "401",
+                "atom_count": 14
+            },
+            {
+                "name": "NAG",
+                "chain": "B",
+                "residue": "402",
+                "atom_count": 14
+            },
+            {
+                "name": "NAG",
+                "chain": "B",
+                "residue": "403",
+                "atom_count": 14
+            },
+            {
+                "name": "NAG",
+                "chain": "D",
+                "residue": "1",
+                "atom_count": 15
+            },
+            {
+                "name": "BDP",
+                "chain": "D",
+                "residue": "2",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "D",
+                "residue": "3",
+                "atom_count": 14
+            },
+            {
+                "name": "BDP",
+                "chain": "D",
+                "residue": "4",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "D",
+                "residue": "5",
+                "atom_count": 14
+            },
+            {
+                "name": "BDP",
+                "chain": "D",
+                "residue": "6",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "D",
+                "residue": "7",
+                "atom_count": 14
+            },
+            {
+                "name": "BDP",
+                "chain": "D",
+                "residue": "8",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "D",
+                "residue": "9",
+                "atom_count": 14
+            },
+            {
+                "name": "GCD",
+                "chain": "D",
+                "residue": "10",
+                "atom_count": 11
+            },
+            {
+                "name": "NAG",
+                "chain": "C",
+                "residue": "1",
+                "atom_count": 15
+            },
+            {
+                "name": "BDP",
+                "chain": "C",
+                "residue": "2",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "C",
+                "residue": "3",
+                "atom_count": 14
+            },
+            {
+                "name": "BDP",
+                "chain": "C",
+                "residue": "4",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "C",
+                "residue": "5",
+                "atom_count": 14
+            },
+            {
+                "name": "BDP",
+                "chain": "C",
+                "residue": "6",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "C",
+                "residue": "7",
+                "atom_count": 14
+            },
+            {
+                "name": "BDP",
+                "chain": "C",
+                "residue": "8",
+                "atom_count": 12
+            },
+            {
+                "name": "NAG",
+                "chain": "C",
+                "residue": "9",
+                "atom_count": 14
+            },
+            {
+                "name": "GCD",
+                "chain": "C",
+                "residue": "10",
+                "atom_count": 11
+            }
+        ],
+        "metals": []
+    },
+    {
+        "protein": "ADAMTS-5",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 217
+            },
+            {
+                "chain": "B",
+                "residues": 212
+            }
+        ],
+        "ligands": [
+            {
+                "name": "OU5",
+                "chain": "A",
+                "residue": "505",
+                "atom_count": 29
+            },
+            {
+                "name": "OU5",
+                "chain": "B",
+                "residue": "505",
+                "atom_count": 29
+            }
+        ],
+        "metals": [
+            {
+                "name": "ZN",
+                "chain": "A",
+                "residue": "501"
+            },
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "502"
+            },
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "503"
+            },
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "504"
+            },
+            {
+                "name": "ZN",
+                "chain": "B",
+                "residue": "501"
+            },
+            {
+                "name": "CA",
+                "chain": "B",
+                "residue": "502"
+            },
+            {
+                "name": "CA",
+                "chain": "B",
+                "residue": "503"
+            },
+            {
+                "name": "CA",
+                "chain": "B",
+                "residue": "504"
+            }
+        ]
+    },
+    {
+        "protein": "COL2A1",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 23
+            },
+            {
+                "chain": "B",
+                "residues": 24
+            },
+            {
+                "chain": "C",
+                "residues": 24
+            }
+        ],
+        "ligands": [
+            {
+                "name": "ACE",
+                "chain": "A",
+                "residue": "0",
+                "atom_count": 2
+            },
+            {
+                "name": "HYP",
+                "chain": "A",
+                "residue": "2",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "A",
+                "residue": "5",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "A",
+                "residue": "8",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "A",
+                "residue": "23",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "A",
+                "residue": "26",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "A",
+                "residue": "29",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "B",
+                "residue": "2",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "B",
+                "residue": "5",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "B",
+                "residue": "8",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "B",
+                "residue": "23",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "B",
+                "residue": "26",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "B",
+                "residue": "29",
+                "atom_count": 8
+            },
+            {
+                "name": "ACE",
+                "chain": "C",
+                "residue": "0",
+                "atom_count": 2
+            },
+            {
+                "name": "HYP",
+                "chain": "C",
+                "residue": "2",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "C",
+                "residue": "5",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "C",
+                "residue": "8",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "C",
+                "residue": "23",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "C",
+                "residue": "26",
+                "atom_count": 8
+            },
+            {
+                "name": "HYP",
+                "chain": "C",
+                "residue": "29",
+                "atom_count": 8
+            }
+        ],
+        "metals": []
+    },
+    {
+        "protein": "HIF-1alpha",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 235
+            },
+            {
+                "chain": "B",
+                "residues": 279
+            },
+            {
+                "chain": "C",
+                "residues": 21
+            },
+            {
+                "chain": "D",
+                "residues": 21
+            }
+        ],
+        "ligands": [],
+        "metals": []
+    },
+    {
+        "protein": "IKK-beta",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 618
+            },
+            {
+                "chain": "B",
+                "residues": 648
+            }
+        ],
+        "ligands": [
+            {
+                "name": "SEP",
+                "chain": "A",
+                "residue": "257",
+                "atom_count": 10
+            },
+            {
+                "name": "KSA",
+                "chain": "A",
+                "residue": "800",
+                "atom_count": 35
+            },
+            {
+                "name": "SEP",
+                "chain": "B",
+                "residue": "177",
+                "atom_count": 10
+            },
+            {
+                "name": "SEP",
+                "chain": "B",
+                "residue": "181",
+                "atom_count": 10
+            },
+            {
+                "name": "KSA",
+                "chain": "B",
+                "residue": "700",
+                "atom_count": 35
+            }
+        ],
+        "metals": []
+    },
+    {
+        "protein": "IL-1beta",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 152
+            },
+            {
+                "chain": "B",
+                "residues": 152
+            }
+        ],
+        "ligands": [
+            {
+                "name": "T9C",
+                "chain": "A",
+                "residue": "201",
+                "atom_count": 35
+            },
+            {
+                "name": "T9C",
+                "chain": "B",
+                "residue": "201",
+                "atom_count": 35
+            }
+        ],
+        "metals": []
+    },
+    {
+        "protein": "IL-6",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 298
+            },
+            {
+                "chain": "B",
+                "residues": 163
+            },
+            {
+                "chain": "C",
+                "residues": 201
+            }
+        ],
+        "ligands": [],
+        "metals": []
+    },
+    {
+        "protein": "MD-2",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 144
+            }
+        ],
+        "ligands": [
+            {
+                "name": "NAG",
+                "chain": "A",
+                "residue": "801",
+                "atom_count": 14
+            },
+            {
+                "name": "NAG",
+                "chain": "A",
+                "residue": "901",
+                "atom_count": 14
+            },
+            {
+                "name": "LP5",
+                "chain": "A",
+                "residue": "501",
+                "atom_count": 48
+            },
+            {
+                "name": "LP4",
+                "chain": "A",
+                "residue": "601",
+                "atom_count": 47
+            }
+        ],
+        "metals": []
+    },
+    {
+        "protein": "MMP-13",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 167
+            },
+            {
+                "chain": "B",
+                "residues": 166
+            }
+        ],
+        "ligands": [
+            {
+                "name": "SO4",
+                "chain": "A",
+                "residue": "701",
+                "atom_count": 5
+            },
+            {
+                "name": "SP6",
+                "chain": "A",
+                "residue": "501",
+                "atom_count": 28
+            },
+            {
+                "name": "HAE",
+                "chain": "A",
+                "residue": "502",
+                "atom_count": 5
+            },
+            {
+                "name": "SP6",
+                "chain": "B",
+                "residue": "501",
+                "atom_count": 28
+            },
+            {
+                "name": "HAE",
+                "chain": "B",
+                "residue": "502",
+                "atom_count": 5
+            }
+        ],
+        "metals": [
+            {
+                "name": "ZN",
+                "chain": "A",
+                "residue": "601"
+            },
+            {
+                "name": "ZN",
+                "chain": "A",
+                "residue": "602"
+            },
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "603"
+            },
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "604"
+            },
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "605"
+            },
+            {
+                "name": "ZN",
+                "chain": "B",
+                "residue": "606"
+            },
+            {
+                "name": "ZN",
+                "chain": "B",
+                "residue": "607"
+            },
+            {
+                "name": "CA",
+                "chain": "B",
+                "residue": "608"
+            },
+            {
+                "name": "CA",
+                "chain": "B",
+                "residue": "609"
+            },
+            {
+                "name": "CA",
+                "chain": "B",
+                "residue": "610"
+            },
+            {
+                "name": "CA",
+                "chain": "B",
+                "residue": "611"
+            }
+        ]
+    },
+    {
+        "protein": "MMP-19",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 508
+            }
+        ],
+        "ligands": [],
+        "metals": []
+    },
+    {
+        "protein": "MMP-7",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 164
+            },
+            {
+                "chain": "B",
+                "residues": 3
+            }
+        ],
+        "ligands": [
+            {
+                "name": "7SF",
+                "chain": "B",
+                "residue": "1",
+                "atom_count": 14
+            },
+            {
+                "name": "GGL",
+                "chain": "B",
+                "residue": "2",
+                "atom_count": 8
+            },
+            {
+                "name": "EOE",
+                "chain": "B",
+                "residue": "6",
+                "atom_count": 8
+            },
+            {
+                "name": "NH2",
+                "chain": "B",
+                "residue": "7",
+                "atom_count": 1
+            }
+        ],
+        "metals": [
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "301"
+            },
+            {
+                "name": "CA",
+                "chain": "A",
+                "residue": "302"
+            },
+            {
+                "name": "ZN",
+                "chain": "A",
+                "residue": "303"
+            },
+            {
+                "name": "ZN",
+                "chain": "A",
+                "residue": "304"
+            }
+        ]
+    },
+    {
+        "protein": "NLRP3",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 476
+            }
+        ],
+        "ligands": [
+            {
+                "name": "A1IUG",
+                "chain": "A",
+                "residue": "701",
+                "atom_count": 28
+            },
+            {
+                "name": "ADP",
+                "chain": "A",
+                "residue": "702",
+                "atom_count": 27
+            }
+        ],
+        "metals": []
+    },
+    {
+        "protein": "SIRT1",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 272
+            },
+            {
+                "chain": "B",
+                "residues": 272
+            }
+        ],
+        "ligands": [
+            {
+                "name": "4I5",
+                "chain": "A",
+                "residue": "601",
+                "atom_count": 18
+            },
+            {
+                "name": "NAD",
+                "chain": "A",
+                "residue": "602",
+                "atom_count": 44
+            },
+            {
+                "name": "4I5",
+                "chain": "B",
+                "residue": "601",
+                "atom_count": 18
+            },
+            {
+                "name": "NAD",
+                "chain": "B",
+                "residue": "602",
+                "atom_count": 44
+            }
+        ],
+        "metals": [
+            {
+                "name": "ZN",
+                "chain": "A",
+                "residue": "603"
+            },
+            {
+                "name": "ZN",
+                "chain": "B",
+                "residue": "603"
+            }
+        ]
+    },
+    {
+        "protein": "SOX9",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 72
+            },
+            {
+                "chain": "B",
+                "residues": 12
+            },
+            {
+                "chain": "C",
+                "residues": 12
+            }
+        ],
+        "ligands": [],
+        "metals": []
+    },
+    {
+        "protein": "STAT3",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 523
+            }
+        ],
+        "ligands": [
+            {
+                "name": "KQV",
+                "chain": "A",
+                "residue": "701",
+                "atom_count": 59
+            }
+        ],
+        "metals": []
+    },
+    {
+        "protein": "TNF-alpha",
+        "chains": [
+            {
+                "chain": "A",
+                "residues": 132
+            },
+            {
+                "chain": "B",
+                "residues": 140
+            },
+            {
+                "chain": "C",
+                "residues": 129
+            },
+            {
+                "chain": "D",
+                "residues": 141
+            }
+        ],
+        "ligands": [
+            {
+                "name": "307",
+                "chain": "A",
+                "residue": "1",
+                "atom_count": 40
+            },
+            {
+                "name": "307",
+                "chain": "C",
+                "residue": "2",
+                "atom_count": 40
+            }
+        ],
+        "metals": []
+    }
+]

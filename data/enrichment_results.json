@@ -1,0 +1,327 @@
+{
+    "status": "success",
+    "input_gene_count": 20,
+    "go_total": 380,
+    "kegg_total": 83,
+    "go": [
+        {
+            "term": "GO:0030198",
+            "description": "Extracellular matrix organization",
+            "gene_count": 9,
+            "fdr": 5.92e-08,
+            "genes": [
+                "SOX9",
+                "MMP7",
+                "MMP13",
+                "ADAMTS5",
+                "MMP3",
+                "MMP1",
+                "COL2A1",
+                "ACAN",
+                "TNF"
+            ]
+        },
+        {
+            "term": "GO:1901700",
+            "description": "Response to oxygen-containing compound",
+            "gene_count": 14,
+            "fdr": 5.92e-08,
+            "genes": [
+                "SIRT1",
+                "TIMP1",
+                "SOX9",
+                "MMP13",
+                "IL1B",
+                "STAT3",
+                "LY96",
+                "MMP3",
+                "NLRP3",
+                "RUNX2",
+                "RELA",
+                "IL6",
+                "TNF",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:0006954",
+            "description": "Inflammatory response",
+            "gene_count": 10,
+            "fdr": 1.14e-07,
+            "genes": [
+                "TIMP1",
+                "IL1B",
+                "STAT3",
+                "LY96",
+                "NLRP3",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:0010033",
+            "description": "Response to organic substance",
+            "gene_count": 16,
+            "fdr": 1.14e-07,
+            "genes": [
+                "SIRT1",
+                "TIMP1",
+                "SOX9",
+                "MMP13",
+                "IL1B",
+                "STAT3",
+                "LY96",
+                "MMP3",
+                "NLRP3",
+                "RUNX2",
+                "COL2A1",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:0010573",
+            "description": "Vascular endothelial growth factor production",
+            "gene_count": 4,
+            "fdr": 5.66e-07,
+            "genes": [
+                "IL1B",
+                "IL6",
+                "TNF",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:0051216",
+            "description": "Cartilage development",
+            "gene_count": 7,
+            "fdr": 5.66e-07,
+            "genes": [
+                "TIMP1",
+                "SOX9",
+                "MMP13",
+                "RUNX2",
+                "COL2A1",
+                "ACAN",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:0001819",
+            "description": "Positive regulation of cytokine production",
+            "gene_count": 9,
+            "fdr": 7.85e-07,
+            "genes": [
+                "SIRT1",
+                "IL1B",
+                "STAT3",
+                "LY96",
+                "NLRP3",
+                "RELA",
+                "IL6",
+                "TNF",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:0009887",
+            "description": "Animal organ morphogenesis",
+            "gene_count": 11,
+            "fdr": 1.02e-06,
+            "genes": [
+                "SOX9",
+                "MMP13",
+                "STAT3",
+                "ADAMTS5",
+                "RUNX2",
+                "COL2A1",
+                "RELA",
+                "IL6",
+                "ACAN",
+                "TNF",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:1901701",
+            "description": "Cellular response to oxygen-containing compound",
+            "gene_count": 11,
+            "fdr": 1.71e-06,
+            "genes": [
+                "SIRT1",
+                "SOX9",
+                "IL1B",
+                "STAT3",
+                "LY96",
+                "MMP3",
+                "NLRP3",
+                "RELA",
+                "IL6",
+                "TNF",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "GO:0022617",
+            "description": "Extracellular matrix disassembly",
+            "gene_count": 5,
+            "fdr": 2.06e-06,
+            "genes": [
+                "MMP7",
+                "MMP13",
+                "ADAMTS5",
+                "MMP3",
+                "MMP1"
+            ]
+        }
+    ],
+    "kegg": [
+        {
+            "term": "hsa04657",
+            "description": "IL-17 signaling pathway",
+            "gene_count": 8,
+            "fdr": 1.22e-11,
+            "genes": [
+                "MMP13",
+                "IL1B",
+                "MMP3",
+                "MMP1",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB"
+            ]
+        },
+        {
+            "term": "hsa05133",
+            "description": "Pertussis",
+            "gene_count": 6,
+            "fdr": 2.12e-08,
+            "genes": [
+                "IL1B",
+                "LY96",
+                "NLRP3",
+                "RELA",
+                "IL6",
+                "TNF"
+            ]
+        },
+        {
+            "term": "hsa01523",
+            "description": "Antifolate resistance",
+            "gene_count": 5,
+            "fdr": 2.58e-08,
+            "genes": [
+                "IL1B",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB"
+            ]
+        },
+        {
+            "term": "hsa04620",
+            "description": "Toll-like receptor signaling pathway",
+            "gene_count": 6,
+            "fdr": 6.05e-08,
+            "genes": [
+                "IL1B",
+                "LY96",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB"
+            ]
+        },
+        {
+            "term": "hsa04625",
+            "description": "C-type lectin receptor signaling pathway",
+            "gene_count": 6,
+            "fdr": 6.05e-08,
+            "genes": [
+                "IL1B",
+                "NLRP3",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB"
+            ]
+        },
+        {
+            "term": "hsa04659",
+            "description": "Th17 cell differentiation",
+            "gene_count": 6,
+            "fdr": 6.05e-08,
+            "genes": [
+                "IL1B",
+                "STAT3",
+                "RELA",
+                "IL6",
+                "IKBKB",
+                "HIF1A"
+            ]
+        },
+        {
+            "term": "hsa04668",
+            "description": "TNF signaling pathway",
+            "gene_count": 6,
+            "fdr": 6.05e-08,
+            "genes": [
+                "IL1B",
+                "MMP3",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB"
+            ]
+        },
+        {
+            "term": "hsa05132",
+            "description": "Salmonella infection",
+            "gene_count": 7,
+            "fdr": 6.05e-08,
+            "genes": [
+                "IL1B",
+                "LY96",
+                "NLRP3",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB"
+            ]
+        },
+        {
+            "term": "hsa05135",
+            "description": "Yersinia infection",
+            "gene_count": 6,
+            "fdr": 9.81e-08,
+            "genes": [
+                "IL1B",
+                "NLRP3",
+                "RELA",
+                "IL6",
+                "TNF",
+                "IKBKB"
+            ]
+        },
+        {
+            "term": "hsa05321",
+            "description": "Inflammatory bowel disease",
+            "gene_count": 5,
+            "fdr": 1.54e-07,
+            "genes": [
+                "IL1B",
+                "STAT3",
+                "RELA",
+                "IL6",
+                "TNF"
+            ]
+        }
+    ]
+}

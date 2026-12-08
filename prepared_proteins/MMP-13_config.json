@@ -1,0 +1,12 @@
+{
+    "protein": "MMP-13",
+    "pdb_id": "2OW9",
+    "chain": "A",
+    "reference_ligand": "SP6",
+    "center_x": 52.703,
+    "center_y": 9.864,
+    "center_z": 10.668,
+    "size_x": 24,
+    "size_y": 24,
+    "size_z": 24
+}

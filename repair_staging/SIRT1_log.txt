@@ -1,0 +1,13 @@
+Template padding will be used.
+[32m gasteiger charges will be read from template file 
+ [0m
+Molecule doesn't contain matching atoms for acidic_proton_loc:{'[H][O][CX3](=O)': 0, '[H][O][SX4](=O)': 0, '[H][O][SX3](=O)': 0, '[H][O][PX4](=O)': 0, '[H][O][PX3](=O)': 0, '[H][O][CX3](=S)': 0, '[H][O][SX4](=S)': 0, '[H][SX2][a]': 0}-> deprotonate returning original mol... 
+
+Files written:
+D:\PS\nutra project\implementation\repair_staging\SIRT1.pdbqt <-- static (i.e., rigid) receptor input file
+
+D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py:1237: RuntimeWarning: Input residues {'A:601': '4I5', 'A:602': 'NAD', 'B:601': '4I5', 'B:602': 'NAD'} not in residue_templates
+
+  warnings.warn(err, RuntimeWarning)
+D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py:1238: RuntimeWarning: Trying to resolve unknown residues by building chemical templates... 
+  warnings.warn("Trying to resolve unknown residues by building chemical templates... ", RuntimeWarning)

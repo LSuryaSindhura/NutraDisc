@@ -1,0 +1,73 @@
+Template padding will be used.
+[32m gasteiger charges will be read from template file 
+ [0m
+
+Error: Creation of data structure for receptor failed.
+
+Details:
+- Template matching failed for: ['A:326', 'A:347', 'A:373', 'A:374', 'A:462']
+These residues can be ignored with option --delete_bad_res or --delete_bad_res_from_box_radius.
+
+Recommendations:
+1. (for batch processing) Use -a/--allow_bad_res to automatically remove residues
+that do not match templates, and --default_altloc to set
+a default altloc variant. Use these at your own risk.
+
+2. (processing individual structure) Inspecting and fixing the input structure is recommended.
+Use --wanted_altloc to set variants for specific residues.
+
+
+
+No template matched for residue_key='A:326'
+tried 6 templates for residue_key='A:326'excess_H_ok=False
+LYS        heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss={4} bond_excess=set()
+NLYS       heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+CLYS       heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss={5} bond_excess={1}
+LYN        heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss={4} bond_excess=set()
+NLYN       heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+CLYN       heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss={5} bond_excess={1}
+
+matched with excess inter-residue bond(s): A:326
+No template matched for residue_key='A:347'
+tried 3 templates for residue_key='A:347'excess_H_ok=False
+GLN        heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+NGLN       heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={4}
+CGLN       heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={1}
+
+matched with excess inter-residue bond(s): A:347
+No template matched for residue_key='A:373'
+tried 9 templates for residue_key='A:373'excess_H_ok=False
+HIE        heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss={4} bond_excess=set()
+HID        heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss={4} bond_excess=set()
+HIP        heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss={4} bond_excess=set()
+NHIE       heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+NHID       heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+NHIP       heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+CHIE       heavy_miss=7 heavy_excess=0 H_excess=[] bond_miss={5} bond_excess={1}
+CHID       heavy_miss=7 heavy_excess=0 H_excess=[] bond_miss={5} bond_excess={1}
+CHIP       heavy_miss=7 heavy_excess=0 H_excess=[] bond_miss={5} bond_excess={1}
+
+matched with excess inter-residue bond(s): A:373
+No template matched for residue_key='A:374'
+tried 9 templates for residue_key='A:374'excess_H_ok=False
+HIE        heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+HID        heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+HIP        heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+NHIE       heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={4}
+NHID       heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={4}
+NHIP       heavy_miss=5 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={4}
+CHIE       heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={1}
+CHID       heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={1}
+CHIP       heavy_miss=6 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={1}
+
+matched with excess inter-residue bond(s): A:374
+No template matched for residue_key='A:462'
+tried 6 templates for residue_key='A:462'excess_H_ok=False
+GLU        heavy_miss=3 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+NGLU       heavy_miss=3 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={4}
+CGLU       heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={1}
+GLH        heavy_miss=3 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess=set()
+NGLH       heavy_miss=3 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={4}
+CGLH       heavy_miss=4 heavy_excess=0 H_excess=[] bond_miss=set() bond_excess={1}
+
+matched with excess inter-residue bond(s): A:462

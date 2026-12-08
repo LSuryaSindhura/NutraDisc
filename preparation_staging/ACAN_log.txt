@@ -1,0 +1,23 @@
+Template padding will be used.
+[32m gasteiger charges will be read from template file 
+ [0m
+Molecule doesn't contain the standard backbone of nucleotides or amino acids. -> no templates will be made. 
+Molecule doesn't contain the standard backbone of nucleotides or amino acids. -> no templates will be made. 
+Molecule doesn't contain the standard backbone of nucleotides or amino acids. -> no templates will be made. 
+
+Error: Creation of data structure for receptor failed.
+
+Details:
+Template generation failed for unknown residues: {'GCD', 'BDP', 'NAG'}, which appear to be linking fragments. 
+Generation of chemical templates with modified backbones, which involves guessing of linker positions and types, are not currently supported. 
+Recommendations:
+1. (to parameterize the residues) Use --add_templates to pass the additional templates with valid linker_labels, 
+2. (to skip the residues) Use --delete_residues to ignore them. Residues will be deleted from the prepared receptor. 
+
+
+
+D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py:1237: RuntimeWarning: Input residues {'A:401': 'NAG', 'A:402': 'NAG', 'A:403': 'NAG', 'B:401': 'NAG', 'B:402': 'NAG', 'B:403': 'NAG', 'D:1': 'NAG', 'D:2': 'BDP', 'D:3': 'NAG', 'D:4': 'BDP', 'D:5': 'NAG', 'D:6': 'BDP', 'D:7': 'NAG', 'D:8': 'BDP', 'D:9': 'NAG', 'D:10': 'GCD', 'C:1': 'NAG', 'C:2': 'BDP', 'C:3': 'NAG', 'C:4': 'BDP', 'C:5': 'NAG', 'C:6': 'BDP', 'C:7': 'NAG', 'C:8': 'BDP', 'C:9': 'NAG', 'C:10': 'GCD'} not in residue_templates
+
+  warnings.warn(err, RuntimeWarning)
+D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py:1238: RuntimeWarning: Trying to resolve unknown residues by building chemical templates... 
+  warnings.warn("Trying to resolve unknown residues by building chemical templates... ", RuntimeWarning)

@@ -1,0 +1,48 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: D:\PS\nutra project\implementation\prepared_proteins\MMP-7.pdbqt
+Ligand: D:\PS\nutra project\implementation\prepared_ligands\Quercetin.pdbqt
+Grid center: X -34.635 Y -17.355 Z -7.94
+Grid size  : X 32.124 Y 26.669 Z 22
+Grid space : 0.375
+Exhaustiveness: 8
+CPU: 2
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 42) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -7.746          0          0
+   2       -7.653      1.758      3.336
+   3       -7.422      1.588      6.798
+   4       -7.422      3.112      4.642
+   5       -7.041      2.001      6.793
+   6       -6.633      3.097       4.74
+   7       -6.544      2.658      6.905
+   8       -6.411      2.399      3.914
+   9       -6.281      11.54      16.34
+

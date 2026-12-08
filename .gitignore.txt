@@ -1,0 +1,13 @@
+venv/
+.venv/
+venv313/
+__pycache__/
+*.pyc
+.env
+.vscode/
+tools/vina.exe
+preparation_staging/
+repair_staging/
+final_staging/
+*_errors.txt
+*_log.txt

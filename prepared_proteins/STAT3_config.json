@@ -1,0 +1,12 @@
+{
+    "protein": "STAT3",
+    "pdb_id": "6NJS",
+    "chain": "A",
+    "reference_ligand": "KQV",
+    "center_x": 13.498,
+    "size_x": 22,
+    "center_y": 54.117,
+    "size_y": 32.653,
+    "center_z": 0.1,
+    "size_z": 24.005
+}

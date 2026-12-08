@@ -1,0 +1,12 @@
+Template padding will be used.
+[32m gasteiger charges will be read from template file 
+ [0m
+
+Files written:
+D:\PS\nutra project\implementation\repair_staging\NLRP3.pdbqt <-- static (i.e., rigid) receptor input file
+
+D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py:1237: RuntimeWarning: Input residues {'A:702': 'ADP'} not in residue_templates
+
+  warnings.warn(err, RuntimeWarning)
+D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py:1238: RuntimeWarning: Trying to resolve unknown residues by building chemical templates... 
+  warnings.warn("Trying to resolve unknown residues by building chemical templates... ", RuntimeWarning)

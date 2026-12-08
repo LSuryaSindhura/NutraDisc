@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutraDisc | IVDD Research</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/3dmol@2.5.5/build/3Dmol-min.js"></script>
+</head>
+
+<body>
+
+    <nav>
+        <h2>NutraDisc</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About IVDD</a>
+            <a href="#analysis">Analysis</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <span class="tag">COMPUTATIONAL RESEARCH PLATFORM</span>
+
+        <h1>Exploring Nutraceuticals in IVDD</h1>
+
+        <p>
+            An integrated molecular docking and network
+            analysis system for intervertebral disc degeneration.
+        </p>
+
+        <a class="button" href="#analysis">
+            Start Analysis
+        </a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>What is IVDD?</h2>
+
+        <p>
+            Intervertebral disc degeneration is a condition
+            involving the gradual deterioration of spinal discs,
+            associated with inflammation and extracellular
+            matrix degradation.
+        </p>
+    </section>
+
+    <section class="analysis" id="analysis">
+
+        <h2>Molecular Interaction Analysis</h2>
+
+        <p>Select a compound and its target protein.</p>
+
+        <form id="analysisForm">
+            
+<label for="mode">Analysis Mode</label>
+
+<select id="mode" required>
+    <option value="published">
+        Published Research Results
+    </option>
+
+    <option value="live">
+        Live Molecular Docking
+    </option>
+</select>
+
+            <label for="compound">
+                Nutraceutical Compound
+            </label>
+
+            <select id="compound" required>
+                <option value="">Select Compound</option>
+                <option>Curcumin</option>
+                <option>Quercetin</option>
+                <option>Resveratrol</option>
+                <option>Melatonin</option>
+                <option>Baicalein</option>
+            </select>
+
+            <label for="protein">
+                Target Protein
+            </label>
+
+            <select id="protein" required>
+                <option value="">Select Protein</option>
+                <option>ADAMTS-5</option>
+                <option>MMP-7</option>
+                <option>MMP-13</option>
+                <option>MMP-19</option>
+                <option>TNF-alpha</option>
+                <option>IL-6</option>
+                <option>IL-1beta</option>
+                <option>IKK-beta</option>
+                <option>NLRP3</option>
+                <option>MD-2</option>
+                <option>HIF-1alpha</option>
+                <option>SIRT1</option>
+                <option>SOX9</option>
+                <option>STAT3</option>
+                <option>COL2A1</option>
+                <option>ACAN</option>
+            </select>
+
+            <button type="submit">
+                Run Analysis
+            </button>
+
+        </form>
+
+        <div id="result" hidden></div>
+
+    </section>
+
+    <section class="features">
+
+        <div class="card">
+            <h3>Molecular Docking</h3>
+            <p>Explore compound-protein binding interactions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Network Analysis</h3>
+            <p>Investigate protein-protein interactions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pathway Analysis</h3>
+            <p>Explore GO and KEGG biological pathways.</p>
+        </div>
+
+    </section>
+
+<section class="network-section" id="network">
+
+    <h2>Protein Interaction Network</h2>
+
+    <p>
+        Explore high-confidence protein associations
+        related to intervertebral disc degeneration.
+    </p>
+
+    <button id="loadNetwork">
+        Generate PPI Network
+    </button>
+
+    <p id="networkStatus"></p>
+
+    <div id="networkStats"></div>
+
+    <div id="cy"></div>
+
+    <div id="nodeDetails">
+        Click a protein node to view its details.
+    </div>
+
+</section>
+
+<section class="network-section" id="hubs">
+
+    <h2>Hub Gene Identification</h2>
+
+    <p>
+        Top 10 genes ranked using Maximal
+        Clique Centrality (MCC).
+    </p>
+
+    <div class="table-container">
+
+        <table id="hubTable">
+
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Gene</th>
+                    <th>MCC Score</th>
+                    <th>Degree</th>
+                    <th>Betweenness</th>
+                </tr>
+            </thead>
+
+            <tbody id="hubTableBody">
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p id="hubStatus">
+        Generate the PPI network to identify hub genes.
+    </p>
+
+</section>
+
+<section class="network-section" id="enrichment">
+
+    <h2>GO and KEGG Enrichment Analysis</h2>
+
+    <p>
+        Identify significant biological processes
+        and pathways associated with IVDD proteins.
+    </p>
+
+    <button id="loadEnrichment">
+        Run Enrichment Analysis
+    </button>
+
+    <p id="enrichmentStatus">
+        Generate the PPI network first.
+    </p>
+
+    <h3>Gene Ontology - Biological Processes</h3>
+
+    <div class="chart-container">
+        <canvas id="goChart"></canvas>
+    </div>
+
+    <div class="table-container">
+
+        <table class="enrichment-table">
+            <thead>
+                <tr>
+                    <th>Biological Process</th>
+                    <th>Gene Count</th>
+                    <th>FDR</th>
+                </tr>
+            </thead>
+
+            <tbody id="goTableBody"></tbody>
+
+        </table>
+
+    </div>
+
+    <h3>KEGG Signaling Pathways</h3>
+
+    <div class="chart-container">
+        <canvas id="keggChart"></canvas>
+    </div>
+
+    <div class="table-container">
+
+        <table class="enrichment-table">
+
+            <thead>
+                <tr>
+                    <th>Pathway</th>
+                    <th>Gene Count</th>
+                    <th>FDR</th>
+                </tr>
+            </thead>
+
+            <tbody id="keggTableBody"></tbody>
+
+        </table>
+
+    </div>
+
+    <p class="notice">
+        Enrichment indicates statistical associations,
+        not confirmed therapeutic effects.
+    </p>
+
+</section>
+
+<section class="network-section" id="visualization">
+
+    <h2>3D Molecular Visualization</h2>
+
+    <p>
+        Explore protein structures, nutraceutical
+        compounds and predicted docking complexes.
+    </p>
+
+    <label for="viewerMode">
+        Visualization Type
+    </label>
+
+    <select id="viewerMode">
+
+        <option value="protein">
+            Protein Structure
+        </option>
+
+        <option value="ligand">
+            Ligand Structure
+        </option>
+
+        <option value="complex">
+            Protein-Ligand Docking Complex
+        </option>
+
+    </select>
+
+    <div class="viewer-controls">
+
+        <button id="loadStructure">
+            Load 3D Structure
+        </button>
+
+        <button id="resetView">
+            Reset View
+        </button>
+
+        <button id="spinStructure">
+            Rotate
+        </button>
+
+    </div>
+
+    <p id="viewerStatus">
+        Select a compound and protein
+        from the analysis section above.
+    </p>
+
+    <div id="moleculeViewer"></div>
+
+    <p class="viewer-help">
+        Drag to rotate | Scroll to zoom
+        | Right-click and drag to move
+    </p>
+
+    <p class="notice">
+        Molecular structures and predicted poses
+        are provided for research purposes only.
+    </p>
+
+</section>
+
+    <footer>
+        <p>NutraDisc | IVDD Research Project</p>
+        <p>For research and educational purposes only.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+</html>

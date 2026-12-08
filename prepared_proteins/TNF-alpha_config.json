@@ -1,0 +1,15 @@
+{
+    "protein": "TNF-alpha",
+    "pdb_id": "2AZ5",
+    "chains": [
+        "A",
+        "B"
+    ],
+    "reference_ligand": "307",
+    "center_x": -19.163,
+    "size_x": 22,
+    "center_y": 74.451,
+    "size_y": 22,
+    "center_z": 33.837,
+    "size_z": 22
+}

@@ -1,0 +1,785 @@
+{
+    "status": "success",
+    "nodes": [
+        {
+            "data": {
+                "id": "SIRT1",
+                "label": "SIRT1",
+                "degree": 6
+            }
+        },
+        {
+            "data": {
+                "id": "TNF",
+                "label": "TNF",
+                "degree": 13
+            }
+        },
+        {
+            "data": {
+                "id": "IL1B",
+                "label": "IL1B",
+                "degree": 17
+            }
+        },
+        {
+            "data": {
+                "id": "IL6",
+                "label": "IL6",
+                "degree": 14
+            }
+        },
+        {
+            "data": {
+                "id": "STAT3",
+                "label": "STAT3",
+                "degree": 11
+            }
+        },
+        {
+            "data": {
+                "id": "HIF1A",
+                "label": "HIF1A",
+                "degree": 7
+            }
+        },
+        {
+            "data": {
+                "id": "RELA",
+                "label": "RELA",
+                "degree": 8
+            }
+        },
+        {
+            "data": {
+                "id": "TIMP1",
+                "label": "TIMP1",
+                "degree": 9
+            }
+        },
+        {
+            "data": {
+                "id": "ADAMTS5",
+                "label": "ADAMTS5",
+                "degree": 7
+            }
+        },
+        {
+            "data": {
+                "id": "MMP13",
+                "label": "MMP13",
+                "degree": 9
+            }
+        },
+        {
+            "data": {
+                "id": "MMP7",
+                "label": "MMP7",
+                "degree": 4
+            }
+        },
+        {
+            "data": {
+                "id": "MMP3",
+                "label": "MMP3",
+                "degree": 9
+            }
+        },
+        {
+            "data": {
+                "id": "MMP1",
+                "label": "MMP1",
+                "degree": 8
+            }
+        },
+        {
+            "data": {
+                "id": "SOX9",
+                "label": "SOX9",
+                "degree": 4
+            }
+        },
+        {
+            "data": {
+                "id": "ACAN",
+                "label": "ACAN",
+                "degree": 7
+            }
+        },
+        {
+            "data": {
+                "id": "COL2A1",
+                "label": "COL2A1",
+                "degree": 4
+            }
+        },
+        {
+            "data": {
+                "id": "RUNX2",
+                "label": "RUNX2",
+                "degree": 9
+            }
+        },
+        {
+            "data": {
+                "id": "LY96",
+                "label": "LY96",
+                "degree": 3
+            }
+        },
+        {
+            "data": {
+                "id": "IKBKB",
+                "label": "IKBKB",
+                "degree": 5
+            }
+        },
+        {
+            "data": {
+                "id": "NLRP3",
+                "label": "NLRP3",
+                "degree": 4
+            }
+        }
+    ],
+    "edges": [
+        {
+            "data": {
+                "id": "edge_0",
+                "source": "SIRT1",
+                "target": "TNF",
+                "score": 0.706
+            }
+        },
+        {
+            "data": {
+                "id": "edge_1",
+                "source": "SIRT1",
+                "target": "IL1B",
+                "score": 0.719
+            }
+        },
+        {
+            "data": {
+                "id": "edge_2",
+                "source": "SIRT1",
+                "target": "IL6",
+                "score": 0.726
+            }
+        },
+        {
+            "data": {
+                "id": "edge_3",
+                "source": "SIRT1",
+                "target": "STAT3",
+                "score": 0.817
+            }
+        },
+        {
+            "data": {
+                "id": "edge_4",
+                "source": "SIRT1",
+                "target": "HIF1A",
+                "score": 0.927
+            }
+        },
+        {
+            "data": {
+                "id": "edge_5",
+                "source": "SIRT1",
+                "target": "RELA",
+                "score": 0.995
+            }
+        },
+        {
+            "data": {
+                "id": "edge_6",
+                "source": "TNF",
+                "target": "TIMP1",
+                "score": 0.727
+            }
+        },
+        {
+            "data": {
+                "id": "edge_7",
+                "source": "TNF",
+                "target": "MMP13",
+                "score": 0.712
+            }
+        },
+        {
+            "data": {
+                "id": "edge_8",
+                "source": "TNF",
+                "target": "IL1B",
+                "score": 0.998
+            }
+        },
+        {
+            "data": {
+                "id": "edge_9",
+                "source": "TNF",
+                "target": "STAT3",
+                "score": 0.939
+            }
+        },
+        {
+            "data": {
+                "id": "edge_10",
+                "source": "TNF",
+                "target": "LY96",
+                "score": 0.716
+            }
+        },
+        {
+            "data": {
+                "id": "edge_11",
+                "source": "TNF",
+                "target": "MMP3",
+                "score": 0.853
+            }
+        },
+        {
+            "data": {
+                "id": "edge_12",
+                "source": "TNF",
+                "target": "MMP1",
+                "score": 0.724
+            }
+        },
+        {
+            "data": {
+                "id": "edge_13",
+                "source": "TNF",
+                "target": "NLRP3",
+                "score": 0.869
+            }
+        },
+        {
+            "data": {
+                "id": "edge_14",
+                "source": "TNF",
+                "target": "RELA",
+                "score": 0.997
+            }
+        },
+        {
+            "data": {
+                "id": "edge_15",
+                "source": "TNF",
+                "target": "IL6",
+                "score": 0.994
+            }
+        },
+        {
+            "data": {
+                "id": "edge_16",
+                "source": "TNF",
+                "target": "HIF1A",
+                "score": 0.818
+            }
+        },
+        {
+            "data": {
+                "id": "edge_17",
+                "source": "TNF",
+                "target": "IKBKB",
+                "score": 0.999
+            }
+        },
+        {
+            "data": {
+                "id": "edge_18",
+                "source": "IL1B",
+                "target": "TIMP1",
+                "score": 0.791
+            }
+        },
+        {
+            "data": {
+                "id": "edge_19",
+                "source": "IL1B",
+                "target": "MMP7",
+                "score": 0.742
+            }
+        },
+        {
+            "data": {
+                "id": "edge_20",
+                "source": "IL1B",
+                "target": "MMP13",
+                "score": 0.823
+            }
+        },
+        {
+            "data": {
+                "id": "edge_21",
+                "source": "IL1B",
+                "target": "LY96",
+                "score": 0.723
+            }
+        },
+        {
+            "data": {
+                "id": "edge_22",
+                "source": "IL1B",
+                "target": "ADAMTS5",
+                "score": 0.737
+            }
+        },
+        {
+            "data": {
+                "id": "edge_23",
+                "source": "IL1B",
+                "target": "RUNX2",
+                "score": 0.76
+            }
+        },
+        {
+            "data": {
+                "id": "edge_24",
+                "source": "IL1B",
+                "target": "HIF1A",
+                "score": 0.771
+            }
+        },
+        {
+            "data": {
+                "id": "edge_25",
+                "source": "IL1B",
+                "target": "ACAN",
+                "score": 0.793
+            }
+        },
+        {
+            "data": {
+                "id": "edge_26",
+                "source": "IL1B",
+                "target": "MMP3",
+                "score": 0.832
+            }
+        },
+        {
+            "data": {
+                "id": "edge_27",
+                "source": "IL1B",
+                "target": "IKBKB",
+                "score": 0.865
+            }
+        },
+        {
+            "data": {
+                "id": "edge_28",
+                "source": "IL1B",
+                "target": "MMP1",
+                "score": 0.873
+            }
+        },
+        {
+            "data": {
+                "id": "edge_29",
+                "source": "IL1B",
+                "target": "STAT3",
+                "score": 0.938
+            }
+        },
+        {
+            "data": {
+                "id": "edge_30",
+                "source": "IL1B",
+                "target": "RELA",
+                "score": 0.99
+            }
+        },
+        {
+            "data": {
+                "id": "edge_31",
+                "source": "IL1B",
+                "target": "IL6",
+                "score": 0.996
+            }
+        },
+        {
+            "data": {
+                "id": "edge_32",
+                "source": "IL1B",
+                "target": "NLRP3",
+                "score": 0.997
+            }
+        },
+        {
+            "data": {
+                "id": "edge_33",
+                "source": "IL6",
+                "target": "TIMP1",
+                "score": 0.938
+            }
+        },
+        {
+            "data": {
+                "id": "edge_34",
+                "source": "IL6",
+                "target": "MMP13",
+                "score": 0.757
+            }
+        },
+        {
+            "data": {
+                "id": "edge_35",
+                "source": "IL6",
+                "target": "STAT3",
+                "score": 0.984
+            }
+        },
+        {
+            "data": {
+                "id": "edge_36",
+                "source": "IL6",
+                "target": "LY96",
+                "score": 0.713
+            }
+        },
+        {
+            "data": {
+                "id": "edge_37",
+                "source": "IL6",
+                "target": "MMP3",
+                "score": 0.887
+            }
+        },
+        {
+            "data": {
+                "id": "edge_38",
+                "source": "IL6",
+                "target": "MMP1",
+                "score": 0.854
+            }
+        },
+        {
+            "data": {
+                "id": "edge_39",
+                "source": "IL6",
+                "target": "NLRP3",
+                "score": 0.86
+            }
+        },
+        {
+            "data": {
+                "id": "edge_40",
+                "source": "IL6",
+                "target": "RUNX2",
+                "score": 0.738
+            }
+        },
+        {
+            "data": {
+                "id": "edge_41",
+                "source": "IL6",
+                "target": "RELA",
+                "score": 0.986
+            }
+        },
+        {
+            "data": {
+                "id": "edge_42",
+                "source": "IL6",
+                "target": "IKBKB",
+                "score": 0.736
+            }
+        },
+        {
+            "data": {
+                "id": "edge_43",
+                "source": "IL6",
+                "target": "HIF1A",
+                "score": 0.8
+            }
+        },
+        {
+            "data": {
+                "id": "edge_44",
+                "source": "STAT3",
+                "target": "TIMP1",
+                "score": 0.772
+            }
+        },
+        {
+            "data": {
+                "id": "edge_45",
+                "source": "STAT3",
+                "target": "IKBKB",
+                "score": 0.749
+            }
+        },
+        {
+            "data": {
+                "id": "edge_46",
+                "source": "STAT3",
+                "target": "RUNX2",
+                "score": 0.762
+            }
+        },
+        {
+            "data": {
+                "id": "edge_47",
+                "source": "STAT3",
+                "target": "MMP1",
+                "score": 0.869
+            }
+        },
+        {
+            "data": {
+                "id": "edge_48",
+                "source": "STAT3",
+                "target": "MMP3",
+                "score": 0.892
+            }
+        },
+        {
+            "data": {
+                "id": "edge_49",
+                "source": "STAT3",
+                "target": "RELA",
+                "score": 0.992
+            }
+        },
+        {
+            "data": {
+                "id": "edge_50",
+                "source": "STAT3",
+                "target": "HIF1A",
+                "score": 0.994
+            }
+        },
+        {
+            "data": {
+                "id": "edge_51",
+                "source": "HIF1A",
+                "target": "RUNX2",
+                "score": 0.844
+            }
+        },
+        {
+            "data": {
+                "id": "edge_52",
+                "source": "HIF1A",
+                "target": "RELA",
+                "score": 0.989
+            }
+        },
+        {
+            "data": {
+                "id": "edge_53",
+                "source": "RELA",
+                "target": "NLRP3",
+                "score": 0.937
+            }
+        },
+        {
+            "data": {
+                "id": "edge_54",
+                "source": "RELA",
+                "target": "IKBKB",
+                "score": 0.999
+            }
+        },
+        {
+            "data": {
+                "id": "edge_55",
+                "source": "TIMP1",
+                "target": "ADAMTS5",
+                "score": 0.731
+            }
+        },
+        {
+            "data": {
+                "id": "edge_56",
+                "source": "TIMP1",
+                "target": "MMP13",
+                "score": 0.886
+            }
+        },
+        {
+            "data": {
+                "id": "edge_57",
+                "source": "TIMP1",
+                "target": "MMP7",
+                "score": 0.925
+            }
+        },
+        {
+            "data": {
+                "id": "edge_58",
+                "source": "TIMP1",
+                "target": "MMP3",
+                "score": 0.999
+            }
+        },
+        {
+            "data": {
+                "id": "edge_59",
+                "source": "TIMP1",
+                "target": "MMP1",
+                "score": 0.999
+            }
+        },
+        {
+            "data": {
+                "id": "edge_60",
+                "source": "ADAMTS5",
+                "target": "MMP13",
+                "score": 0.899
+            }
+        },
+        {
+            "data": {
+                "id": "edge_61",
+                "source": "ADAMTS5",
+                "target": "RUNX2",
+                "score": 0.741
+            }
+        },
+        {
+            "data": {
+                "id": "edge_62",
+                "source": "ADAMTS5",
+                "target": "COL2A1",
+                "score": 0.807
+            }
+        },
+        {
+            "data": {
+                "id": "edge_63",
+                "source": "ADAMTS5",
+                "target": "MMP3",
+                "score": 0.89
+            }
+        },
+        {
+            "data": {
+                "id": "edge_64",
+                "source": "ADAMTS5",
+                "target": "ACAN",
+                "score": 0.972
+            }
+        },
+        {
+            "data": {
+                "id": "edge_65",
+                "source": "MMP13",
+                "target": "SOX9",
+                "score": 0.777
+            }
+        },
+        {
+            "data": {
+                "id": "edge_66",
+                "source": "MMP13",
+                "target": "COL2A1",
+                "score": 0.862
+            }
+        },
+        {
+            "data": {
+                "id": "edge_67",
+                "source": "MMP13",
+                "target": "ACAN",
+                "score": 0.944
+            }
+        },
+        {
+            "data": {
+                "id": "edge_68",
+                "source": "MMP13",
+                "target": "RUNX2",
+                "score": 0.945
+            }
+        },
+        {
+            "data": {
+                "id": "edge_69",
+                "source": "MMP7",
+                "target": "MMP3",
+                "score": 0.787
+            }
+        },
+        {
+            "data": {
+                "id": "edge_70",
+                "source": "MMP7",
+                "target": "MMP1",
+                "score": 0.878
+            }
+        },
+        {
+            "data": {
+                "id": "edge_71",
+                "source": "MMP3",
+                "target": "ACAN",
+                "score": 0.902
+            }
+        },
+        {
+            "data": {
+                "id": "edge_72",
+                "source": "MMP3",
+                "target": "MMP1",
+                "score": 0.985
+            }
+        },
+        {
+            "data": {
+                "id": "edge_73",
+                "source": "MMP1",
+                "target": "ACAN",
+                "score": 0.815
+            }
+        },
+        {
+            "data": {
+                "id": "edge_74",
+                "source": "SOX9",
+                "target": "ACAN",
+                "score": 0.896
+            }
+        },
+        {
+            "data": {
+                "id": "edge_75",
+                "source": "SOX9",
+                "target": "COL2A1",
+                "score": 0.944
+            }
+        },
+        {
+            "data": {
+                "id": "edge_76",
+                "source": "SOX9",
+                "target": "RUNX2",
+                "score": 0.98
+            }
+        },
+        {
+            "data": {
+                "id": "edge_77",
+                "source": "ACAN",
+                "target": "RUNX2",
+                "score": 0.8
+            }
+        },
+        {
+            "data": {
+                "id": "edge_78",
+                "source": "COL2A1",
+                "target": "RUNX2",
+                "score": 0.777
+            }
+        }
+    ],
+    "statistics": {
+        "total_nodes": 20,
+        "total_edges": 79,
+        "average_degree": 7.9,
+        "clustering_coefficient": 0.727
+    }
+}

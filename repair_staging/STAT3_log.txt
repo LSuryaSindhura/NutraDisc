@@ -1,0 +1,44 @@
+Template padding will be used.
+[32m gasteiger charges will be read from template file 
+ [0m
+
+[RDKit] ERROR:[10:47:17] Explicit valence for atom # 6 O, 4, is greater than permitted
+Traceback (most recent call last):
+  File "D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py", line 2534, in _pdb_to_residue_mols
+    pdbmol, _, missed_altloc, needed_altloc = _aux_altloc_mol_build(
+                                              ~~~~~~~~~~~~~~~~~~~~~^
+        atom_field_list,
+        ^^^^^^^^^^^^^^^^
+        requested_altloc,
+        ^^^^^^^^^^^^^^^^^
+        default_altloc,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\utils\rdkitutils.py", line 415, in _aux_altloc_mol_build
+    _ = Chem.SanitizeMol(pdbmol)
+rdkit.Chem.rdchem.AtomValenceException: Explicit valence for atom # 6 O, 4, is greater than permitted
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\cli\mk_prepare_receptor.py", line 1257, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\cli\mk_prepare_receptor.py", line 720, in main
+    polymer = Polymer.from_pdb_string(
+        pdb_string,
+    ...<12 lines>...
+        adj_padding=args.adj_padding
+    )
+  File "D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py", line 1653, in from_pdb_string
+    tmp_raw_input_mols = cls._pdb_to_residue_mols(
+        pdb_string,
+        wanted_altloc,
+        default_altloc,
+    )
+  File "D:\PS\nutra project\implementation\venv\Lib\site-packages\meeko\polymer.py", line 2541, in _pdb_to_residue_mols
+    raise RuntimeError(msg)
+RuntimeError: unable to build rdkit mol for residue CYS corresponding to key A:687

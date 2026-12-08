@@ -1,0 +1,14 @@
+{
+    "protein": "MMP-7",
+    "pdb_id": "7WXX",
+    "chains": [
+        "A"
+    ],
+    "reference_ligand": "Peptide",
+    "center_x": -34.635,
+    "size_x": 32.124,
+    "center_y": -17.355,
+    "size_y": 26.669,
+    "center_z": -7.94,
+    "size_z": 22
+}

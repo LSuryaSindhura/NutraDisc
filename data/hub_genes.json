@@ -1,0 +1,72 @@
+[
+    {
+        "rank": 1,
+        "gene": "IL1B",
+        "mcc_score": 1716,
+        "degree": 17,
+        "betweenness": 0.2392
+    },
+    {
+        "rank": 2,
+        "gene": "IL6",
+        "mcc_score": 1644,
+        "degree": 14,
+        "betweenness": 0.0972
+    },
+    {
+        "rank": 3,
+        "gene": "TNF",
+        "mcc_score": 1614,
+        "degree": 13,
+        "betweenness": 0.0726
+    },
+    {
+        "rank": 4,
+        "gene": "STAT3",
+        "mcc_score": 1584,
+        "degree": 11,
+        "betweenness": 0.0347
+    },
+    {
+        "rank": 5,
+        "gene": "RELA",
+        "mcc_score": 864,
+        "degree": 8,
+        "betweenness": 0.0082
+    },
+    {
+        "rank": 6,
+        "gene": "TIMP1",
+        "mcc_score": 780,
+        "degree": 9,
+        "betweenness": 0.0219
+    },
+    {
+        "rank": 7,
+        "gene": "MMP3",
+        "mcc_score": 762,
+        "degree": 9,
+        "betweenness": 0.0215
+    },
+    {
+        "rank": 8,
+        "gene": "MMP1",
+        "mcc_score": 750,
+        "degree": 8,
+        "betweenness": 0.0126
+    },
+    {
+        "rank": 9,
+        "gene": "HIF1A",
+        "mcc_score": 744,
+        "degree": 7,
+        "betweenness": 0.007
+    },
+    {
+        "rank": 10,
+        "gene": "SIRT1",
+        "mcc_score": 720,
+        "degree": 6,
+        "betweenness": 0.0
+    }
+]

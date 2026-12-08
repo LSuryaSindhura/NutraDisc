@@ -1,0 +1,12 @@
+{
+    "protein": "IL-1beta",
+    "pdb_id": "8C3U",
+    "chain": "A",
+    "reference_ligand": "T9C",
+    "center_x": -16.845,
+    "size_x": 22,
+    "center_y": -5.696,
+    "size_y": 22,
+    "center_z": -42.888,
+    "size_z": 22
+}

@@ -1,0 +1,9 @@
+{
+    "protein": "MMP-13",
+    "reference_ligand": "SP6",
+    "pdb_id": "2OW9",
+    "binding_energy": -12.286,
+    "rmsd_angstrom": 0.819,
+    "threshold_angstrom": 2.0,
+    "validation": "PASS"
+}

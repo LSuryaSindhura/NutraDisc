@@ -1,0 +1,7 @@
+Template padding will be used.
+[32m gasteiger charges will be read from template file 
+ [0m
+
+Files written:
+D:\PS\nutra project\implementation\preparation_staging\MMP-19.pdbqt <-- static (i.e., rigid) receptor input file
+
